@@ -1,6 +1,6 @@
 {
   "name": "hyoo_calc",
-  "version": "0.0.1",
+  "version": "0.0.20261221164621",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,11 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*",
+    "fake-indexeddb": "*"
+  },
   "keywords": [
     "$hyoo_calc",
     "$hyoo",
@@ -308,10 +313,5 @@
     "$mol_csv_serial",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*",
-    "fake-indexeddb": "*"
-  }
+  ]
 }
