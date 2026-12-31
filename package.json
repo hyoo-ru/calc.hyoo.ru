@@ -1,6 +1,6 @@
 {
   "name": "hyoo_calc",
-  "version": "0.0.20261230145806",
+  "version": "0.0.20261231151147",
   "exports": {
     "node": {
       "import": "./node.mjs",
